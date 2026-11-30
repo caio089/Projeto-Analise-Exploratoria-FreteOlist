@@ -22,7 +22,7 @@ st.info(
 
 import pandas as pd
 
-# [IA] registro 1 — leitura do arquivo final para validar a integração
+# [IA] registro 6 — leitura do arquivo final para validar a integração
 
 df = pd.read_csv("data/processed/olist_frete_analitico.csv")
 

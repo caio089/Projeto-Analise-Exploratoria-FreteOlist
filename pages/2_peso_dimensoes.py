@@ -15,7 +15,7 @@ st.write(
     "e o valor do frete cobrado."
 )
 
-# [IA] registro 15 — revisão e organização da análise física dos produtos
+# [IA] registro 6 — revisão e organização da análise física dos produtos
 
 @st.cache_data
 def carregar_dados():

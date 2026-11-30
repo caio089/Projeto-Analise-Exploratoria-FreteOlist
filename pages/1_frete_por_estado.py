@@ -14,7 +14,7 @@ st.write(
     "Análise do impacto do frete no valor total dos pedidos."
 )
 
-# [IA] registro 14 — organização dos indicadores e filtros por estado
+# [IA] registro 6 — organização dos indicadores e filtros por estado
 
 @st.cache_data
 def carregar_dados():

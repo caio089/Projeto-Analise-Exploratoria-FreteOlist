@@ -15,7 +15,7 @@ st.write(
     "poderia atingir mais clientes."
 )
 
-# [IA] registro 13 — consolidação dos indicadores de impacto por estado
+# [IA] registro 6 — consolidação dos indicadores de impacto por estado
 
 @st.cache_data
 def carregar_dados():

@@ -7,5 +7,8 @@
 | 3 | 26/11/2026 | João Manoel | Cursor | Dúvida se o cliente entra pelo `customer_id` do pedido e se esse merge duplica item | Confirmei que o join é N:1 e que a contagem de linhas tem que bater | Rodei `03_transformacoes.py`: 112.650 antes e depois | - |
 | 4 | 26/11/2026 | João Manoel | Cursor | Perguntei o que fazer na razão quando preço + frete do pedido dá zero | Deixar o campo vazio nesse caso, em vez de estourar a divisão | Coloquei a condição no código e contei: 0 pedidos com total zero | - |
 | 5 | 26/11/2026 | João Manoel | Cursor | Dúvida no MinMax e no Z-score quando não há variação na coluna | Vi que a conta divide por zero. O combinado foi gravar 0 e não apagar a coluna original | Nenhuma coluna escalada tinha variância zero. Conferi média 0 e desvio 1 no Z-score de `price` | - |
+| 6 | 27/11/2026 | Geovanny | ChatGPT | Desenvolvimento das três páginas do dashboard Streamlit, incluindo indicadores, tabelas, gráficos e filtros interativos | Orientações de programação, cálculos e correções de erros | Executei o código e testei o funcionamento das páginas e dos filtros | - |
+| 7 | 27/11/2026 | Geovanny | ChatGPT | Organização, revisão e preparação do dashboard para publicação | Orientações para ajustes e publicação no Streamlit Community Cloud | Revisei os códigos e acompanhei a publicação do dashboard | - |
+| 8 | 30/11/2026 | Geovanny | ChatGPT | Validação final do dashboard publicado | Orientações para testar a aplicação | Testei o acesso público, a navegação, os filtros, as tabelas e os gráficos das três páginas | https://wztrsvflwfutj2ftcm2e6f.streamlit.app/ |
 
 Diário de decisões, sumário executivo, respostas de negócio e conclusões foram escritos pela equipe, sem IA.

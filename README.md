@@ -10,7 +10,7 @@ Trabalho final de Ciência de Dados (UNIFSA) — Briefing 4 (precificação de f
 | **João Manoel** | Frente 2 | Transforms, features, dicionário (`03_transformacoes.py`, `docs/dicionario_dados.md`) | Feita |
 | **Ryan** | Frente 3 | Pipeline + CSV final (`04_pipeline.py`, `05_testes_pipeline.py`) | Feita |
 | **Geroba** | Frente 4 | Painel Streamlit | Feito |
-| **Erick** | Entrega final | README, relatório PDF (A/B/C) e envio | Em andamento |
+| **Erick** | Entrega final | README, relatório PDF (A/B/C) e envio (`docs/relatorio_final.pdf`) | Feita |
 
 Há também EDA de apoio em `notebooks/01_eda.ipynb` (entrada da limpeza).
 

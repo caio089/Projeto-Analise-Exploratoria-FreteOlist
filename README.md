@@ -9,12 +9,10 @@ Trabalho final de Ciência de Dados (UNIFSA) — Briefing 4 (precificação de f
 | **Caio** | **Frente 1** | Limpeza + diário (`02_limpeza.py`, `docs/diario_decisoes.md`) | Feita |
 | **João Manoel** | Frente 2 | Transforms, features, dicionário (`03_transformacoes.py`, `docs/dicionario_dados.md`) | Feita |
 | **Ryan** | Frente 3 | Pipeline + CSV final (`04_pipeline.py`, `05_testes_pipeline.py`) | Feita |
-| **Geroba** | Frente 4 | Painel Streamlit | Aguardando |
-| **Erick** | Apoio / entrega | Consolidação PDF e envio (combinar com a equipe) | Aguardando |
+| **Geroba** | Frente 4 | Painel Streamlit | Feito |
+| **Erick** | Entrega final | README, relatório PDF (A/B/C) e envio | Em andamento |
 
 Há também EDA de apoio em `notebooks/01_eda.ipynb` (entrada da limpeza).
-
-O que falta (João / Ryan / Geroba / Erick): [`docs/o_que_falta_fazer.md`](docs/o_que_falta_fazer.md)
 
 ## Perguntas (Briefing 4)
 
@@ -105,7 +103,36 @@ pipeline = importlib.import_module("04_pipeline")
 df = pipeline.preprocessar(*pipeline.ler_brutos())
 ```
 
+## Frente 4 — painel
+
+```bash
+streamlit run app.py
+```
+
+Lê o `data/processed/olist_frete_analitico.csv`. Uma página por pergunta.
+
+## Processo
+
+Seguimos o CRISP-DM:
+
+1. Negócio: as 3 perguntas do Briefing 4.
+2. Dados: EDA das 5 tabelas no `notebooks/01_eda.ipynb` e diagnóstico em `docs/diagnostico_e_contrato.md`.
+3. Preparação: limpeza (`02_limpeza.py`), merges e features (`03_transformacoes.py`) e pipeline (`04_pipeline.py`), que gera o CSV final.
+4. Avaliação: testes do pipeline (`05_testes_pipeline.py`), painel no Streamlit e relatório em PDF.
+
+## Desafios
+
+- A base tem uma linha por item, então o frete do pedido aparece repetido. Somamos por `order_id` e contamos cada pedido uma vez.
+- O merge podia duplicar linhas. Tiramos chaves repetidas e conferimos: 112.650 linhas antes e depois.
+- 775 pedidos (0,78%) não tinham item. Foram removidos porque não têm preço nem frete.
+- O teste com 1 pedido deu erro no MinMax (divisão por zero). O João corrigiu e os 8 testes passaram.
+- O CSV precisava ficar abaixo de 100 MB no GitHub. Ficou com 76,4 MB.
+
+## Conclusões
+
+Com esse trabalho, conseguimos perceber que o frete tem um impacto maior em alguns estados do que em outros. Vimos também que o peso e o volume dos produtos têm relação com o valor do frete, com correlações de 0,45 e 0,37, respectivamente, mas não são os únicos fatores que podem influenciar nesse valor. Na nossa visão, uma revisão dos preços do frete poderia beneficiar bastante os clientes. Porém, sentimos falta de algumas informações, como a distância percorrida e os contratos com as transportadoras, que poderiam ajudar a entender melhor esses valores. Durante o trabalho, conseguimos colocar em prática o que aprendemos na disciplina e entender melhor a importância da ciência de dados para analisar problemas reais.
+
 ## Links
 
 - GitHub: https://github.com/caio089/Projeto-Analise-Exploratoria-FreteOlist
-- Streamlit: (Frente 4)
+- Streamlit: https://wztrsvflwfutj2ftcm2e6f.streamlit.app

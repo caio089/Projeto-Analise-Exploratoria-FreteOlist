@@ -19,26 +19,21 @@ TERESINA – PI
 
 # Parte A — Sumário executivo
 
-(ESCRITO PELA EQUIPE, SEM IA — apagar esta linha e os números de apoio abaixo depois de escrever)
+## Pergunta 1 — Em quais estados o frete pesa mais?
 
-Números de apoio, tirados do CSV final:
+Com base na nossa análise, identificamos que os estados onde o frete representa uma maior parte do valor total do pedido são Roraima (22,2%), Maranhão (20,9%), Rondônia (19,8%), Amazonas (19,7%) e Piauí (19,6%). Já São Paulo apresentou o menor percentual, com 12,1%. Também observamos que Roraima possui poucos pedidos, o que deve ser considerado na interpretação dos resultados.
 
-- Base: 98.666 pedidos, 112.650 itens, 27 UFs, compras de set/2016 a set/2018.
-- No geral, o frete é 14,2% de tudo que os clientes pagaram (produtos + frete). Por pedido, a mediana é 18,3%.
-- Maior peso do frete no valor pago: RR 22,2% (só 46 pedidos), MA 20,9% (740), RO 19,8% (247), AM 19,7% (147), PI 19,6% (493), SE 19,3% (345).
-- Menor: SP 12,1% (41.375 pedidos), MS 14,1%, DF 14,3%.
-- SP, RJ e MG juntos têm 66,6% dos pedidos.
-- Correlação frete × peso: 0,45 (Spearman). Frete × volume: 0,37.
-- Frete mediano por faixa de peso: até 500 g R$ 15,10; 500 g a 1 kg R$ 16,11; 1 a 5 kg R$ 17,88; acima de 5 kg R$ 30,01.
-- Em 4.124 itens o frete foi maior que o preço do produto.
+## Pergunta 2 — Peso e dimensões justificam o frete?
 
-Pergunta 1 — Em quais estados o frete pesa mais?
+Durante a análise, percebemos que produtos mais pesados e maiores tendem a apresentar um frete mais caro. Produtos de até 500 gramas possuem um frete mediano de R$ 15,10, enquanto produtos acima de 5 kg chegam a R$ 30,01. Porém, a correlação encontrada mostra que o peso e as dimensões explicam apenas parte do valor do frete, indicando que outros fatores também podem influenciar na cobrança.
 
-Pergunta 2 — Peso e dimensões justificam o frete?
+## Pergunta 3 — Onde a revisão do frete teria mais impacto?
 
-Pergunta 3 — Onde a revisão do frete teria mais impacto?
+Acreditamos que uma revisão da política de frete teria maior impacto proporcional nos estados das regiões Norte e Nordeste, principalmente no Maranhão e no Piauí, onde o frete representa uma parcela elevada do valor dos pedidos. Entretanto, São Paulo, Rio de Janeiro e Minas Gerais também devem ser considerados, pois juntos concentram 66,6% dos pedidos. Dessa forma, uma redução no frete nesses estados poderia beneficiar uma quantidade maior de clientes.
 
-Recomendações:
+## Recomendações
+
+Na nossa opinião, a Olist deveria analisar melhor o valor do frete nos estados onde ele pesa mais no bolso dos clientes, principalmente no Maranhão e no Piauí. Também achamos interessante buscar formas de diminuir o frete nos estados que possuem mais pedidos, pois isso beneficiaria mais clientes. Seria interessante analisar também outros fatores que podem estar deixando o frete mais caro.
 
 ---
 
@@ -224,7 +219,7 @@ A limpeza não mudou o frete. Como não removemos nenhum item nem cortamos valor
 
 ## 9. Conclusão
 
-(ESCRITO PELA EQUIPE, SEM IA)
+Com esse trabalho, conseguimos perceber que o frete tem um impacto maior em alguns estados do que em outros. Vimos também que o peso e o volume dos produtos têm relação com o valor do frete, com correlações de 0,45 e 0,37, respectivamente, mas não são os únicos fatores que podem influenciar nesse valor. Na nossa visão, uma revisão dos preços do frete poderia beneficiar bastante os clientes. Porém, sentimos falta de algumas informações, como a distância percorrida e os contratos com as transportadoras, que poderiam ajudar a entender melhor esses valores. Durante o trabalho, conseguimos colocar em prática o que aprendemos na disciplina e entender melhor a importância da ciência de dados para analisar problemas reais.
 
 ---
 

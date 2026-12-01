@@ -130,7 +130,7 @@ Seguimos o CRISP-DM:
 
 ## Conclusões
 
-(a preencher pela equipe)
+Com esse trabalho, conseguimos perceber que o frete tem um impacto maior em alguns estados do que em outros. Vimos também que o peso e o volume dos produtos têm relação com o valor do frete, com correlações de 0,45 e 0,37, respectivamente, mas não são os únicos fatores que podem influenciar nesse valor. Na nossa visão, uma revisão dos preços do frete poderia beneficiar bastante os clientes. Porém, sentimos falta de algumas informações, como a distância percorrida e os contratos com as transportadoras, que poderiam ajudar a entender melhor esses valores. Durante o trabalho, conseguimos colocar em prática o que aprendemos na disciplina e entender melhor a importância da ciência de dados para analisar problemas reais.
 
 ## Links
 

@@ -8,6 +8,6 @@
 | 4 | 26/11/2026 | João Manoel | Cursor | Perguntei o que fazer na razão quando preço + frete do pedido dá zero | Deixar o campo vazio nesse caso, em vez de estourar a divisão | Coloquei a condição no código e contei: 0 pedidos com total zero | - |
 | 5 | 26/11/2026 | João Manoel | Cursor | Dúvida no MinMax e no Z-score quando não há variação na coluna | Vi que a conta divide por zero. O combinado foi gravar 0 e não apagar a coluna original | Nenhuma coluna escalada tinha variância zero. Conferi média 0 e desvio 1 no Z-score de `price` | - |
 | 6 | 26/11/2026 | Ryan | Claude | Usei Claude para melhorar o código | - | - | - |
-| 7 | 30/11/2026 | Erick | Claude | Ajuda no README: texto das seções Processo e Desafios e passo a passo do deploy no Streamlit | Usei o texto como base | Conferi cada número com o `docs/diario_decisoes.md` e o `docs/testes_pipeline.md` e testei as 3 páginas do painel publicado | - |
+| 7 | 30/11/2026 | Erick | Claude | Ajuda no README (Processo e Desafios), texto da Parte B do relatório, prints do painel, histograma do frete e passo a passo do deploy no Streamlit | Usei o texto e as figuras como base | Conferi cada número com o `docs/diario_decisoes.md`, o `docs/testes_pipeline.md` e o CSV final e testei as 3 páginas do painel publicado | - |
 
 Diário de decisões, sumário executivo, respostas de negócio e conclusões foram escritos pela equipe, sem IA.
